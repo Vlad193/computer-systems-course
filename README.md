@@ -1,0 +1,7 @@
+- [Lab 1. Представлення даних у пам'яті комп'ютера](labs/lab01-data-representation/README.md)
+- [Lab 2. Від C до Assembly та машинного коду](labs/lab02-assembly/README.md)
+- [Lab 3. Побудова програми, ELF та організація пам'яті](labs/lab03-build-elf-memory/README.md)
+- [Lab 4. Процеси, системні виклики та fork() / exec() / wait()](labs/lab04-processes/README.md)
+- [Lab 5. Потоки, Race Conditions та Mutex](labs/lab05-threads/README.md)
+- [Lab 6. Віртуальна пам'ять, File Descriptors та I/O](labs/lab06-memory-io/README.md)
+- [Lab 7. Pipes, Redirection, Signals та Mini-Shell](labs/lab07-ipc-shell/README.md)
